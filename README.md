@@ -10,7 +10,7 @@
 
 <a href="https://shareque-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/shareque-syed-200b1b384">LinkedIn</a> &nbsp;·&nbsp;
-<a href="mailto:sharequesyed1335@gmail.com">Email</a>
+
 
 </div>
 
