@@ -20,6 +20,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**gsoc-journey**](https://github.com/sharequesyed/gsoc-journey) | My journey to be able to do open source contribution in GSOC  | `Python` |
 | [**SubsiGuardAI**](https://github.com/sharequesyed/SubsiGuardAI) | Real-time coal mine subsidence monitoring with sensors and web dashboard | `JavaScript` `ESP32` `FastAPI` |
 | [**Web-Fruit-Ninja**](https://github.com/sharequesyed/Web-Fruit-Ninja) | Browser-based Fruit Ninja controlled via real-time hand and face tracking | `JavaScript` `MediaPipe` |
 | [**instagram-unfollower-tracker**](https://github.com/sharequesyed/instagram-unfollower-tracker) | Client-side tool to parse Instagram exports and track unfollowers privately | `React` `Vite` `Tailwind` |
