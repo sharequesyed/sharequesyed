@@ -1,88 +1,77 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · sharequesyed</sub></p>
-<h1>Shareque</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img src="./assets/hero-3d.svg" width="100%" alt="Syed Shareque 3D Hero Banner" />
 
-<p><a href="https://github.com/sharequesyed">GitHub</a> &nbsp;·&nbsp; <a href="https://shareque-portfolio.vercel.app/">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/287033987?u=dd538801b0e2fe2824a43497fa762659be0740cd&amp;v=4" width="180" alt="Shareque GitHub avatar" />
-</td>
-</tr>
-</table>
+<br /><br />
+
+<a href="https://shareque-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-shareque--portfolio.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/shareque-syed-200b1b384">
+  <img src="https://img.shields.io/badge/LinkedIn-Shareque%20Syed-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:sharequesyed1335@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Python · TypeScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>13 repositories · 3 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>139 contributions · 30 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
+### Proof at a Glance
 
 <table width="100%">
 <tr>
 <td width="25%" align="center"><strong>13</strong><br /><sub>Repositories</sub></td>
 <td width="25%" align="center"><strong>3</strong><br /><sub>Stars</sub></td>
 <td width="25%" align="center"><strong>139</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+<td width="25%" align="center"><strong>30</strong><br /><sub>Active Days</sub></td>
 </tr>
 </table>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Shareque GitHub proof metrics" />
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-stats-1&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stats?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Shareque GitHub proof metrics" />
+  </picture>
 </p>
 
-<h2>Selected work</h2>
+---
+
+### Selected Work
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&repos=sharequesyed%2FSubsiGuardAI%2Csharequesyed%2FHacker_rank_solutions%2Csharequesyed%2Finstagram-unfollower-tracker%2Csharequesyed%2FWeb-Fruit-Ninja&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&repos=sharequesyed%2FSubsiGuardAI%2Csharequesyed%2FHacker_rank_solutions%2Csharequesyed%2Finstagram-unfollower-tracker%2Csharequesyed%2FWeb-Fruit-Ninja&v=recruiter-projects-1&mode=dark" width="100%" alt="Shareque selected projects" />
-</picture>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/sharequesyed/SubsiGuardAI">SubsiGuardAI</a></h3>
+  <p>Real-time monitoring and analytics interface built with modern web tooling and sensor-driven architecture.</p>
+  <p><sub>JavaScript · ⭐ 1</sub></p>
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/sharequesyed/SubsiGuardAI">SubsiGuardAI</a></h3>
-<p>A selected public project.</p>
-<p><sub>JavaScript · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/sharequesyed/SubsiGuardAI">Read the repository →</a></p>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/sharequesyed/Web-Fruit-Ninja">Web-Fruit-Ninja</a></h3>
+  <p>Browser-based Fruit Ninja powered by real-time MediaPipe hand and face tracking in vanilla JS.</p>
+  <p><sub>JavaScript · Computer Vision</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/sharequesyed/instagram-unfollower-tracker">instagram-unfollower-tracker</a></h3>
+  <p>Client-side React, Vite &amp; Tailwind app to parse Instagram data exports and track unfollowers privately.</p>
+  <p><sub>JavaScript · React</sub></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/sharequesyed/Hacker_rank_solutions">Hacker_rank_solutions</a></h3>
+  <p>Automated daily sync of algorithmic problem solutions and practice logs via GitHub Actions.</p>
+  <p><sub>Python · DSA</sub></p>
 </td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/sharequesyed/Hacker_rank_solutions">Hacker_rank_solutions</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/sharequesyed/instagram-unfollower-tracker">instagram-unfollower-tracker</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/sharequesyed/Web-Fruit-Ninja">Web-Fruit-Ninja</a></h3><p>play fruit ninja on your web browser with your hands acting as a knife,,, girls can use their tounge...</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
+---
 
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Shareque technology stack" />
-</picture>
-</p>
+### Tech Stack
 
 <table width="100%">
 <tr>
@@ -94,22 +83,28 @@
 </tr>
 </table>
 
-<h2>Consistency signal</h2>
-
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Shareque contribution activity" />
-</picture>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
 </p>
 
-<hr />
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/sharequesyed">GitHub</a><br /><a href="https://shareque-portfolio.vercel.app/">Website</a></td>
-</tr>
-</table>
+### 3D Contribution Skyline
 
-<p align="center"><sub>Shareque · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D Contribution Graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Open to engineering collaborations, open-source projects &amp; ambitious builds · <a href="https://shareque-portfolio.vercel.app/">shareque-portfolio.vercel.app</a></sub>
+</p>
