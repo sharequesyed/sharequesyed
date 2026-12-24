@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/assets/hero-light.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
   <img src="./assets/hero-light.svg" width="100%" alt="Shareque 3D Hero" />
 </picture>
 
