@@ -1,101 +1,63 @@
 <div align="center">
 
-<img src="./assets/hero-3d.svg" width="100%" alt="Syed Shareque 3D Hero Banner" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-light.svg" width="100%" alt="Shareque 3D Hero" />
+</picture>
 
 <br /><br />
 
-<a href="https://shareque-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-shareque--portfolio.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/shareque-syed-200b1b384">
-  <img src="https://img.shields.io/badge/LinkedIn-Shareque%20Syed-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="mailto:sharequesyed1335@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<a href="https://shareque-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/shareque-syed-200b1b384">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:sharequesyed1335@gmail.com">Email</a>
 
 </div>
 
----
+<br />
 
-### Proof at a Glance
+### Projects
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>13</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>139</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>30</strong><br /><sub>Active Days</sub></td>
-</tr>
-</table>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**SubsiGuardAI**](https://github.com/sharequesyed/SubsiGuardAI) | Real-time coal mine subsidence monitoring with sensors and web dashboard | `JavaScript` `ESP32` `FastAPI` |
+| [**Web-Fruit-Ninja**](https://github.com/sharequesyed/Web-Fruit-Ninja) | Browser-based Fruit Ninja controlled via real-time hand and face tracking | `JavaScript` `MediaPipe` |
+| [**instagram-unfollower-tracker**](https://github.com/sharequesyed/instagram-unfollower-tracker) | Client-side tool to parse Instagram exports and track unfollowers privately | `React` `Vite` `Tailwind` |
+| [**Hacker_rank_solutions**](https://github.com/sharequesyed/Hacker_rank_solutions) | Automated daily sync of algorithmic problem solutions via GitHub Actions | `Python` `DSA` |
+
+<br />
+
+### Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-111827?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind-111827?style=flat-square&logo=tailwindcss&logoColor=38B2AC" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/C++-111827?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/OpenCV-111827?style=flat-square&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/ESP32-111827?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32" />
+</p>
+
+<br />
+
+### Contributions
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-stats-1&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stats?username=sharequesyed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F287033987%3Fu%3Ddd538801b0e2fe2824a43497fa762659be0740cd%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Shareque GitHub proof metrics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sharequesyed&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F8FAFC&text_color=94A3B8&icon_color=60A5FA" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sharequesyed&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0F172A&text_color=475569&icon_color=2563EB" />
+    <img src="https://github-readme-stats.vercel.app/api?username=sharequesyed&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0F172A&text_color=475569&icon_color=2563EB" height="165" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sharequesyed&layout=compact&hide_border=true&bg_color=0D1117&title_color=F8FAFC&text_color=94A3B8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sharequesyed&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0F172A&text_color=475569" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharequesyed&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0F172A&text_color=475569" height="165" alt="Top Languages" />
   </picture>
 </p>
-
----
-
-### Selected Work
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/sharequesyed/SubsiGuardAI">SubsiGuardAI</a></h3>
-  <p>Real-time monitoring and analytics interface built with modern web tooling and sensor-driven architecture.</p>
-  <p><sub>JavaScript · ⭐ 1</sub></p>
-</td>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/sharequesyed/Web-Fruit-Ninja">Web-Fruit-Ninja</a></h3>
-  <p>Browser-based Fruit Ninja powered by real-time MediaPipe hand and face tracking in vanilla JS.</p>
-  <p><sub>JavaScript · Computer Vision</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/sharequesyed/instagram-unfollower-tracker">instagram-unfollower-tracker</a></h3>
-  <p>Client-side React, Vite &amp; Tailwind app to parse Instagram data exports and track unfollowers privately.</p>
-  <p><sub>JavaScript · React</sub></p>
-</td>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/sharequesyed/Hacker_rank_solutions">Hacker_rank_solutions</a></h3>
-  <p>Automated daily sync of algorithmic problem solutions and practice logs via GitHub Actions.</p>
-  <p><sub>Python · DSA</sub></p>
-</td>
-</tr>
-</table>
-
----
-
-### Tech Stack
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>41% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>31% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>15% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>C++</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
-</p>
-
----
-
-### 3D Contribution Skyline
 
 <p align="center">
   <picture>
@@ -103,8 +65,4 @@
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
     <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D Contribution Graph" />
   </picture>
-</p>
-
-<p align="center">
-  <sub>Open to engineering collaborations, open-source projects &amp; ambitious builds · <a href="https://shareque-portfolio.vercel.app/">shareque-portfolio.vercel.app</a></sub>
 </p>
